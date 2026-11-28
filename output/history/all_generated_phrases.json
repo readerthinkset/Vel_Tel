@@ -8098,7 +8098,28 @@
       "transliteration": "Oka vishayam choodu, taruvaata inkoTi",
       "category": "Positive Life",
       "generated_at": "2026-11-28T07:39:58.632848"
+    },
+    {
+      "english": "Stand tall, relax your shoulders, breathe.",
+      "telugu": "నిటారుగా నిలబడండి, భుజాలు రిలాక్స్ చేసి, శ్వాస తీసుకోండి.",
+      "transliteration": "Nitarāga nilabaḍaṇḍi, bhujālu relax chesi, śvāsa tīsukoṇḍi.",
+      "category": "Balance",
+      "generated_at": "2026-11-28T16:52:48.715137"
+    },
+    {
+      "english": "Breathe in, feel steady, then exhale.",
+      "telugu": "లోపల శ్వాస తీసుకోండి, స్థిరంగా ఫీల్ అవ్వండి, తర్వాత ఊదండి.",
+      "transliteration": "Lopala śvāsa tīsukoṇḍi, sthiramāga feel avvandi, tarvāta ūdaṇḍi.",
+      "category": "Balance",
+      "generated_at": "2026-11-28T16:52:48.715153"
+    },
+    {
+      "english": "Keep your gaze forward, breathe normally.",
+      "telugu": "చూపు ముందు ఉంచండి, సాధారణంగా శ్వాస తీసుకోండి.",
+      "transliteration": "Chūpu mundu uñchāṇḍi, sādhāraṇanga śvāsa tīsukoṇḍi.",
+      "category": "Balance",
+      "generated_at": "2026-11-28T16:52:48.715154"
     }
   ],
-  "last_updated": "2026-11-28T07:39:58.632849"
+  "last_updated": "2026-11-28T16:52:48.715156"
 }
