@@ -8140,7 +8140,28 @@
       "transliteration": "Eeroju meede, control teesuko.",
       "category": "Strength",
       "generated_at": "2026-11-28T22:30:45.163112"
+    },
+    {
+      "english": "Which platform does it leave from?",
+      "telugu": "ఇది ఏ ప్లాట్‌ఫారమ్ నుండి వెళ్తుంది?",
+      "transliteration": "Idi e platform nundi veltundi?",
+      "category": "Travel",
+      "generated_at": "2026-11-29T07:15:09.587723"
+    },
+    {
+      "english": "Does this train stop at Warangal?",
+      "telugu": "ఈ రైలు వరంగల్‌లో ఆగుతుందా?",
+      "transliteration": "Ee railu warangal-lo aagutunda?",
+      "category": "Travel",
+      "generated_at": "2026-11-29T07:15:09.587737"
+    },
+    {
+      "english": "How long is the ride to Tirupati?",
+      "telugu": "తిరుపతికి ప్రయాణం ఎంత సేపు?",
+      "transliteration": "Tirupatiki prayaanam entha sepu?",
+      "category": "Travel",
+      "generated_at": "2026-11-29T07:15:09.587739"
     }
   ],
-  "last_updated": "2026-11-28T22:30:45.163114"
+  "last_updated": "2026-11-29T07:15:09.587740"
 }
