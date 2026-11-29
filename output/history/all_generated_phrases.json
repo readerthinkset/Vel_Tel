@@ -8182,7 +8182,28 @@
       "transliteration": "Meeru baagane chestunnaru, konasaagisthoo undandi.",
       "category": "Happiness",
       "generated_at": "2026-11-29T16:56:30.122880"
+    },
+    {
+      "english": "Hey, friend, long time no see.",
+      "telugu": "ఏయ్, ఫ్రెండ్, చాలాకాలమైంది.",
+      "transliteration": "Ey, friend, chala kaalam ayyindi.",
+      "category": "Friendship",
+      "generated_at": "2026-11-29T22:41:01.539254"
+    },
+    {
+      "english": "How’s it going, friend, tell me?",
+      "telugu": "ఎలా ఉంది, ఫ్రెండ్, చెప్పు నాకే?",
+      "transliteration": "Ela undi, friend, cheppu naake?",
+      "category": "Friendship",
+      "generated_at": "2026-11-29T22:41:01.539264"
+    },
+    {
+      "english": "Sorry, I forgot to message you.",
+      "telugu": "సారీ, మెసేజ్ చేయడం మర్చిపోయాను.",
+      "transliteration": "Saari, message cheyyadam marchipoyaanu.",
+      "category": "Friendship",
+      "generated_at": "2026-11-29T22:41:01.539266"
     }
   ],
-  "last_updated": "2026-11-29T16:56:30.122882"
+  "last_updated": "2026-11-29T22:41:01.539268"
 }
