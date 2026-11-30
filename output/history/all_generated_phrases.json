@@ -8224,7 +8224,28 @@
       "transliteration": "Perfect kosam aagoddu, matlade.",
       "category": "Motivation",
       "generated_at": "2026-11-30T08:03:17.808895"
+    },
+    {
+      "english": "What time is it right now?",
+      "telugu": "ఇప్పుడెంత సమయం అయింది?",
+      "transliteration": "Ippudeintha samayam ayyindi?",
+      "category": "Time",
+      "generated_at": "2026-11-30T21:24:50.352072"
+    },
+    {
+      "english": "Do you know the time, please?",
+      "telugu": "సమయం చెప్పగలరా, ప్లీజ్?",
+      "transliteration": "Samayam cheppagalara, please?",
+      "category": "Time",
+      "generated_at": "2026-11-30T21:24:50.352084"
+    },
+    {
+      "english": "It’s five o’clock already!",
+      "telugu": "ఇప్పటికే అయిదు గంటలయ్యాయి!",
+      "transliteration": "Ippatike ayidu gantalu ayyayi!",
+      "category": "Time",
+      "generated_at": "2026-11-30T21:24:50.352086"
     }
   ],
-  "last_updated": "2026-11-30T08:03:17.808896"
+  "last_updated": "2026-11-30T21:24:50.352088"
 }
