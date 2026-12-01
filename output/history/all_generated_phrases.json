@@ -8245,7 +8245,28 @@
       "transliteration": "Ippatike ayidu gantalu ayyayi!",
       "category": "Time",
       "generated_at": "2026-11-30T21:24:50.352086"
+    },
+    {
+      "english": "Hold on, things will ease up.",
+      "telugu": "ఓపిక పట్టుకో, పరిస్థితులు కాస్త తేలికవుతాయి.",
+      "transliteration": "Opika pattuko, paristhitulu kasta telikavuthayi.",
+      "category": "Hope",
+      "generated_at": "2026-12-01T06:50:45.255471"
+    },
+    {
+      "english": "Even now, hope is still working.",
+      "telugu": "ఇప్పటికీ, ఆశ పని చేస్తూనే ఉంటుంది.",
+      "transliteration": "Ippatiki, aasha pani chesthoone untundi.",
+      "category": "Hope",
+      "generated_at": "2026-12-01T06:50:45.255488"
+    },
+    {
+      "english": "Let hope do the thinking for you.",
+      "telugu": "ఆశని నీకోసం ఆలోచించనివ్వు.",
+      "transliteration": "Aashani neekosam alochinchaneivvu.",
+      "category": "Hope",
+      "generated_at": "2026-12-01T06:50:45.255489"
     }
   ],
-  "last_updated": "2026-11-30T21:24:50.352088"
+  "last_updated": "2026-12-01T06:50:45.255491"
 }
