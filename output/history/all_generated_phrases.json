@@ -8308,7 +8308,28 @@
       "transliteration": "Tappula nunchi nerchukondi, navvi mundukelli",
       "category": "Inspiration",
       "generated_at": "2026-12-02T05:46:46.599902"
+    },
+    {
+      "english": "Please forgive me for what happened.",
+      "telugu": "ఏం జరిగిందో దానికి నన్ను క్షమించండి.",
+      "transliteration": "Eyem jarigindo daniki nannu kshaminchandi",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-02T13:58:27.596331"
+    },
+    {
+      "english": "I’m sorry, I didn’t mean it.",
+      "telugu": "సారీ, నేను అలా అనుకోలేదు.",
+      "transliteration": "Saari, nenu alaa anukoledu",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-02T13:58:27.596345"
+    },
+    {
+      "english": "Can we put this aside, please?",
+      "telugu": "దీన్ని పక్కన పెడదామా, ప్లీజ్?",
+      "transliteration": "Deenni pakkan pedadaamaa, please",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-02T13:58:27.596347"
     }
   ],
-  "last_updated": "2026-12-02T05:46:46.599904"
+  "last_updated": "2026-12-02T13:58:27.596348"
 }
