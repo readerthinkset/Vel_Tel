@@ -8434,7 +8434,28 @@
       "transliteration": "Manchi vibes naakantha chuttu unnayi",
       "category": "Joy",
       "generated_at": "2026-12-04T16:58:28.320455"
+    },
+    {
+      "english": "Please write one number here.",
+      "telugu": "ఇక్కడ ఒక నంబర్ రాయండి, దయచేసి.",
+      "transliteration": "IkkaDa oka number raayandi, dayachesi.",
+      "category": "Numbers",
+      "generated_at": "2026-12-04T23:15:06.328960"
+    },
+    {
+      "english": "Can you show me two numbers?",
+      "telugu": "మీరు నాకు రెండు నంబర్లు చూపిస్తారా?",
+      "transliteration": "Meeru naaku rendu numbers choopisthara?",
+      "category": "Numbers",
+      "generated_at": "2026-12-04T23:15:06.328973"
+    },
+    {
+      "english": "I’m choosing the number five.",
+      "telugu": "నేను ఐదు నంబర్ ఎంచుకుంటున్నాను.",
+      "transliteration": "Nenu aidu number enchukuntunnanu.",
+      "category": "Numbers",
+      "generated_at": "2026-12-04T23:15:06.328975"
     }
   ],
-  "last_updated": "2026-12-04T16:58:28.320456"
+  "last_updated": "2026-12-04T23:15:06.328976"
 }
