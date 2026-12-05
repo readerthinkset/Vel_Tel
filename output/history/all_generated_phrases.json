@@ -8497,7 +8497,28 @@
       "transliteration": "Okkasaari ayinaa evari sangathi adigandi",
       "category": "Kindness",
       "generated_at": "2026-12-05T17:11:30.202429"
+    },
+    {
+      "english": "This design, is it available in black?",
+      "telugu": "ఈ డిజైన్, నల్ల రంగులో ఉందా?",
+      "transliteration": "Ee design, nalla rangulo undaa?",
+      "category": "Shopping",
+      "generated_at": "2026-12-05T22:42:41.490796"
+    },
+    {
+      "english": "What’s the price for this shirt?",
+      "telugu": "ఈ చొక్కాకి ధర ఎంత?",
+      "transliteration": "Ee chokkaki dhara entha?",
+      "category": "Shopping",
+      "generated_at": "2026-12-05T22:42:41.490808"
+    },
+    {
+      "english": "Do you have it in cotton fabric?",
+      "telugu": "ఇది కాటన్ ఫ్యాబ్రిక్ ఉందా?",
+      "transliteration": "Idhi cotton fabric undaa?",
+      "category": "Shopping",
+      "generated_at": "2026-12-05T22:42:41.490809"
     }
   ],
-  "last_updated": "2026-12-05T17:11:30.202430"
+  "last_updated": "2026-12-05T22:42:41.490811"
 }
