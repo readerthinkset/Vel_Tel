@@ -8455,7 +8455,28 @@
       "transliteration": "Nenu aidu number enchukuntunnanu.",
       "category": "Numbers",
       "generated_at": "2026-12-04T23:15:06.328975"
+    },
+    {
+      "english": "You feel like home to me.",
+      "telugu": "నీతోనే నాకు ఇల్లు అన్నట్టుంది.",
+      "transliteration": "Neethoṇe naaku illu annattundi.",
+      "category": "Love",
+      "generated_at": "2026-12-05T07:35:47.361121"
+    },
+    {
+      "english": "I’m always happy when you text.",
+      "telugu": "నువ్వు మెసేజ్ చేస్తే, నాకు ఆనందమే.",
+      "transliteration": "Nuvvu message chesthe, naaku anandame.",
+      "category": "Love",
+      "generated_at": "2026-12-05T07:35:47.361137"
+    },
+    {
+      "english": "Let me spoil you a little.",
+      "telugu": "కొంచెం నిన్ను ముద్దుగా చూసుకుంటా.",
+      "transliteration": "Konchem ninnu muddaga choosukunta.",
+      "category": "Love",
+      "generated_at": "2026-12-05T07:35:47.361139"
     }
   ],
-  "last_updated": "2026-12-04T23:15:06.328976"
+  "last_updated": "2026-12-05T07:35:47.361141"
 }
