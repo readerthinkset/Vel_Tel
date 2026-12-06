@@ -8539,7 +8539,28 @@
       "transliteration": "Atthayyaa, naatho koorchondi.",
       "category": "Family Terms",
       "generated_at": "2026-12-06T07:22:56.009176"
+    },
+    {
+      "english": "I’ll get it bit by bit.",
+      "telugu": "నేను ఒక్కొక్కటిగా అర్థం చేసుకుంటాను.",
+      "transliteration": "Nenu okkokkatiga ardham chesukuntanu",
+      "category": "Confidence",
+      "generated_at": "2026-12-06T17:06:03.756580"
+    },
+    {
+      "english": "It’s fine if I forget.",
+      "telugu": "నేను మరిచినా బాగానే ఉంటుంది.",
+      "transliteration": "Nenu marchina baagane untundi",
+      "category": "Confidence",
+      "generated_at": "2026-12-06T17:06:03.756598"
+    },
+    {
+      "english": "I can speak, even if short.",
+      "telugu": "చిన్నగా అయినా నేను మాట్లాడగలను.",
+      "transliteration": "Chinnaga aina nenu maatladagalanu",
+      "category": "Confidence",
+      "generated_at": "2026-12-06T17:06:03.756600"
     }
   ],
-  "last_updated": "2026-12-06T07:22:56.009179"
+  "last_updated": "2026-12-06T17:06:03.756602"
 }
