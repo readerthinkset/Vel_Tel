@@ -8560,7 +8560,28 @@
       "transliteration": "Chinnaga aina nenu maatladagalanu",
       "category": "Confidence",
       "generated_at": "2026-12-06T17:06:03.756600"
+    },
+    {
+      "english": "Can I see the specials today?",
+      "telugu": "ఈ రోజు స్పెషల్స్ చూపిస్తారా?",
+      "transliteration": "Ee roju specials choopisthara?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-06T22:47:13.290688"
+    },
+    {
+      "english": "I’ll have this, please.",
+      "telugu": "ఇది ఇస్తారా, దయచేసి.",
+      "transliteration": "Idi isthara, dayachesi.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-06T22:47:13.290701"
+    },
+    {
+      "english": "Can we get two biryanis?",
+      "telugu": "రెండు బిర్యానీలు తెస్తారా?",
+      "transliteration": "Rendu biryanilu testhara?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-06T22:47:13.290703"
     }
   ],
-  "last_updated": "2026-12-06T17:06:03.756602"
+  "last_updated": "2026-12-06T22:47:13.290705"
 }
