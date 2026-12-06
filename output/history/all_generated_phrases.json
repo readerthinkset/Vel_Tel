@@ -8518,7 +8518,28 @@
       "transliteration": "Idhi cotton fabric undaa?",
       "category": "Shopping",
       "generated_at": "2026-12-05T22:42:41.490809"
+    },
+    {
+      "english": "Mom, can I have water?",
+      "telugu": "అమ్మా, నాకు నీళ్లు ఇవ్వవా?",
+      "transliteration": "Ammaa, naaku neelluu ivvaa?",
+      "category": "Family Terms",
+      "generated_at": "2026-12-06T07:22:56.009161"
+    },
+    {
+      "english": "Dad, I finished my homework.",
+      "telugu": "నాన్నా, నా హోంవర్క్ అయిపోయింది.",
+      "transliteration": "Naannaa, naa homework aayipoyindi.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-06T07:22:56.009174"
+    },
+    {
+      "english": "Grandma, come sit with me.",
+      "telugu": "అత్తయ్యా, నాతో కూర్చోండి.",
+      "transliteration": "Atthayyaa, naatho koorchondi.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-06T07:22:56.009176"
     }
   ],
-  "last_updated": "2026-12-05T22:42:41.490811"
+  "last_updated": "2026-12-06T07:22:56.009179"
 }
