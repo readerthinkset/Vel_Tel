@@ -8602,7 +8602,28 @@
       "transliteration": "Kshamīchandi, nēnu tappu chesaanu.",
       "category": "Common Expressions",
       "generated_at": "2026-12-07T07:57:00.234316"
+    },
+    {
+      "english": "I need help at this location, please.",
+      "telugu": "ఈ చోటు దగ్గర నాకు సహాయం కావాలి, ప్లీజ్.",
+      "transliteration": "Ee chotu daggara naaku sahayam kaavali, please.",
+      "category": "Emergency",
+      "generated_at": "2026-12-07T21:51:12.516942"
+    },
+    {
+      "english": "Please send someone right away.",
+      "telugu": "దయచేసి వెంటనే ఎవరో ఒకరిని పంపండి.",
+      "transliteration": "Dayachesi ventane evaro okarini pampండి.",
+      "category": "Emergency",
+      "generated_at": "2026-12-07T21:51:12.516956"
+    },
+    {
+      "english": "I’m not feeling well, please.",
+      "telugu": "నాకు బాగా లేదు, ప్లీజ్.",
+      "transliteration": "Naaku baaga ledu, please.",
+      "category": "Emergency",
+      "generated_at": "2026-12-07T21:51:12.516958"
     }
   ],
-  "last_updated": "2026-12-07T07:57:00.234318"
+  "last_updated": "2026-12-07T21:51:12.516960"
 }
