@@ -8581,7 +8581,28 @@
       "transliteration": "Rendu biryanilu testhara?",
       "category": "Restaurant",
       "generated_at": "2026-12-06T22:47:13.290703"
+    },
+    {
+      "english": "Hi, how’s it going with you?",
+      "telugu": "హాయ్, మీ సంగతేంటి?",
+      "transliteration": "Haai, mee sangatheenti?",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-07T07:57:00.234301"
+    },
+    {
+      "english": "Thanks a lot, I really appreciate it.",
+      "telugu": "చాలా ధన్యవాదాలు, నిజంగా కృతజ్ఞతలు.",
+      "transliteration": "Chaalā dhanyavaādaalu, nijangaa krutagnatālu.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-07T07:57:00.234314"
+    },
+    {
+      "english": "Sorry, I made a mistake.",
+      "telugu": "క్షమించండి, నేను తప్పు చేశాను.",
+      "transliteration": "Kshamīchandi, nēnu tappu chesaanu.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-07T07:57:00.234316"
     }
   ],
-  "last_updated": "2026-12-06T22:47:13.290705"
+  "last_updated": "2026-12-07T07:57:00.234318"
 }
