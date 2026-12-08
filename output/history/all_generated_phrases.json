@@ -8623,7 +8623,28 @@
       "transliteration": "Naaku baaga ledu, please.",
       "category": "Emergency",
       "generated_at": "2026-12-07T21:51:12.516958"
+    },
+    {
+      "english": "Hi, how are you feeling today?",
+      "telugu": "హాయ్, ఈరోజు మీకు ఎలా ఉంది?",
+      "transliteration": "Hai, ee roju meeku ela undi?",
+      "category": "Greetings",
+      "generated_at": "2026-12-08T05:00:44.977934"
+    },
+    {
+      "english": "Hey, how’s everything going with you?",
+      "telugu": "హేయ్, మీ దగ్గర అంతా ఎలా సాగుతోంది?",
+      "transliteration": "Hey, me daggara antha ela saagutondi?",
+      "category": "Greetings",
+      "generated_at": "2026-12-08T05:00:44.977946"
+    },
+    {
+      "english": "Good morning, did you sleep well?",
+      "telugu": "శుభోదయం, బాగా నిద్ర పడ్డారా?",
+      "transliteration": "Shubhodayam, baaga nidra paddaara?",
+      "category": "Greetings",
+      "generated_at": "2026-12-08T05:00:44.977948"
     }
   ],
-  "last_updated": "2026-12-07T21:51:12.516960"
+  "last_updated": "2026-12-08T05:00:44.977949"
 }
