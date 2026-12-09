@@ -8686,7 +8686,28 @@
       "transliteration": "Nee tension kante nuvvu balamainavallu.",
       "category": "Strength",
       "generated_at": "2026-12-08T20:25:18.610258"
+    },
+    {
+      "english": "Keep going, you’re getting better.",
+      "telugu": "కొంచెం కొంచెంగా, మీకు ఇంకా మెరుగవుతోంది.",
+      "transliteration": "Konchem konchemga, meeku inka merugavuthondi",
+      "category": "Growth",
+      "generated_at": "2026-12-09T01:51:24.534219"
+    },
+    {
+      "english": "Today, focus on one small thing.",
+      "telugu": "ఈరోజు ఒక్క చిన్న విషయంపైన ఫోకస్ చేయండి.",
+      "transliteration": "Ee roju okka chinna vishayam paina focus cheyyandi",
+      "category": "Growth",
+      "generated_at": "2026-12-09T01:51:24.534232"
+    },
+    {
+      "english": "It’s okay to start messy.",
+      "telugu": "అసభ్యంగా మొదలైనా పర్వాలేదు.",
+      "transliteration": "Asabhyaanga modalainaa parvaaledu",
+      "category": "Growth",
+      "generated_at": "2026-12-09T01:51:24.534234"
     }
   ],
-  "last_updated": "2026-12-08T20:25:18.610260"
+  "last_updated": "2026-12-09T01:51:24.534236"
 }
