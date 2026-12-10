@@ -8770,7 +8770,28 @@
       "transliteration": "Nemmadi ga, nijamga anukunnadi cheppu.",
       "category": "Courage",
       "generated_at": "2026-12-10T06:16:14.029245"
+    },
+    {
+      "english": "What time does this open?",
+      "telugu": "ఇది ఎప్పుడెప్పుడు తెరుస్తారు?",
+      "transliteration": "Idi eppudekkada terustharu?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-10T14:22:44.525355"
+    },
+    {
+      "english": "Is there a nearby pharmacy?",
+      "telugu": "ఇక్కడ దగ్గర్లో ఫార్మసీ ఉందా?",
+      "transliteration": "Ikkada ddaggarlo pharmacy undaa?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-10T14:22:44.525366"
+    },
+    {
+      "english": "Can you point me there?",
+      "telugu": "అక్కడికి చూపించగలరా?",
+      "transliteration": "Akkadiki choopinchagalaraa?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-10T14:22:44.525368"
     }
   ],
-  "last_updated": "2026-12-10T06:16:14.029247"
+  "last_updated": "2026-12-10T14:22:44.525370"
 }
