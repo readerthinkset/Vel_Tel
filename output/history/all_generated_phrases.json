@@ -8749,7 +8749,28 @@
       "transliteration": "Ee roju, nijamga mee best ivvandi.",
       "category": "Success",
       "generated_at": "2026-12-09T23:27:39.722030"
+    },
+    {
+      "english": "Do it, even if you’re nervous.",
+      "telugu": "నెర్వస్‌గా ఉన్నా, చేసేయ్.",
+      "transliteration": "Nervus'ga unna, chesey.",
+      "category": "Courage",
+      "generated_at": "2026-12-10T06:16:14.029232"
+    },
+    {
+      "english": "Worry later, act right now.",
+      "telugu": "తర్వాత ఆందోళన, ఇప్పుడు పని మొదలు.",
+      "transliteration": "Tarvata aandolana, ippudu pani modalu.",
+      "category": "Courage",
+      "generated_at": "2026-12-10T06:16:14.029243"
+    },
+    {
+      "english": "Say what you mean, quietly.",
+      "telugu": "నెమ్మదిగా, నిజంగా అనుకున్నది చెప్పు.",
+      "transliteration": "Nemmadi ga, nijamga anukunnadi cheppu.",
+      "category": "Courage",
+      "generated_at": "2026-12-10T06:16:14.029245"
     }
   ],
-  "last_updated": "2026-12-09T23:27:39.722032"
+  "last_updated": "2026-12-10T06:16:14.029247"
 }
