@@ -8854,7 +8854,28 @@
       "transliteration": "Chinna kshanaley pedda santoshme isthayi.",
       "category": "Happiness",
       "generated_at": "2026-12-11T15:12:02.469682"
+    },
+    {
+      "english": "I want to speak Telugu, little by little.",
+      "telugu": "నేను తెలుగు మాట్లాడాలనుకుంటున్నాను, కాస్త కాస్తగా.",
+      "transliteration": "Nenu telugu matladalani untunnanu, kastha kasthaga.",
+      "category": "Purpose",
+      "generated_at": "2026-12-12T01:30:21.990948"
+    },
+    {
+      "english": "Today I’ll try a simple Telugu greeting.",
+      "telugu": "ఈ రోజు నేను సింపుల్‌గా తెలుగు నమస్కారం ట్రై చేస్తాను.",
+      "transliteration": "Ee roju nenu simple ga telugu namaskaram try chestanu.",
+      "category": "Purpose",
+      "generated_at": "2026-12-12T01:30:21.990961"
+    },
+    {
+      "english": "I’ll listen first, then respond in Telugu.",
+      "telugu": "ముందుగా వింటాను, తర్వాత తెలుగు లోనే జవాబు ఇస్తాను.",
+      "transliteration": "Mundugaa vintanu, taruvatha telugu lone javabu istanu.",
+      "category": "Purpose",
+      "generated_at": "2026-12-12T01:30:21.990962"
     }
   ],
-  "last_updated": "2026-12-11T15:12:02.469684"
+  "last_updated": "2026-12-12T01:30:21.990964"
 }
