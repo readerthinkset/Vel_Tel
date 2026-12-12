@@ -8896,7 +8896,28 @@
       "transliteration": "Anni aagipoyinattu anipinchinaa, aashane enchuko.",
       "category": "Hope",
       "generated_at": "2026-12-12T08:13:17.292308"
+    },
+    {
+      "english": "It’s okay, I forgive you.",
+      "telugu": "పర్వాలేదు, నేను నిన్ను క్షమిస్తున్నాను.",
+      "transliteration": "Parvaaledu, nenu ninnu kshaminchutunnanu.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-12T14:44:45.634041"
+    },
+    {
+      "english": "Please, don’t worry about it.",
+      "telugu": "దయచేసి, దానిగురించి టెన్షన్ పడకండి.",
+      "transliteration": "Dayachesi, daanigurinchi tension padakandi.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-12T14:44:45.634053"
+    },
+    {
+      "english": "I’m letting this go, okay?",
+      "telugu": "ఇది నేను వదిలేస్తున్నాను, సరేనా?",
+      "transliteration": "Idi nenu vadilisestunnanu, sarenaa?",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-12T14:44:45.634055"
     }
   ],
-  "last_updated": "2026-12-12T08:13:17.292310"
+  "last_updated": "2026-12-12T14:44:45.634057"
 }
