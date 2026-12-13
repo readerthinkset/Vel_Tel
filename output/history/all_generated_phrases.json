@@ -8980,7 +8980,28 @@
       "transliteration": "Simple ainaa, chinnaga maatladandi",
       "category": "Inspiration",
       "generated_at": "2026-12-13T13:17:32.079244"
+    },
+    {
+      "english": "Excuse me, how do I get there?",
+      "telugu": "క్షమించండి, అక్కడికి ఎలా వెళ్తాను?",
+      "transliteration": "Kshaminchandi, akkadiki ela veltaanu?",
+      "category": "Travel",
+      "generated_at": "2026-12-13T23:45:48.217815"
+    },
+    {
+      "english": "Can I pay in cash here?",
+      "telugu": "ఇక్కడ నగదు పెట్టుకోవచ్చా?",
+      "transliteration": "Ikkada n’gadu pettukovachaa?",
+      "category": "Travel",
+      "generated_at": "2026-12-13T23:45:48.217826"
+    },
+    {
+      "english": "Is there a cheaper option?",
+      "telugu": "ఇంకా చీప్‌గా ఏదైనా ఉందా?",
+      "transliteration": "Inka cheep-ga edaina undaa?",
+      "category": "Travel",
+      "generated_at": "2026-12-13T23:45:48.217828"
     }
   ],
-  "last_updated": "2026-12-13T13:17:32.079245"
+  "last_updated": "2026-12-13T23:45:48.217830"
 }
