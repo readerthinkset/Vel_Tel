@@ -8917,7 +8917,28 @@
       "transliteration": "Idi nenu vadilisestunnanu, sarenaa?",
       "category": "Forgiveness",
       "generated_at": "2026-12-12T14:44:45.634055"
+    },
+    {
+      "english": "Friend, thanks for standing by me.",
+      "telugu": "మిత్రమా, నా పక్కన ఉన్నందుకు ధన్యవాదాలు.",
+      "transliteration": "Mithrama, naa pakkana undinanduku dhanyavaadaalu.",
+      "category": "Friendship",
+      "generated_at": "2026-12-13T00:03:46.318014"
+    },
+    {
+      "english": "We’ll catch up soon, okay?",
+      "telugu": "త్వరలో కలిసేలా చూద్దాం, సరేనా?",
+      "transliteration": "Thvaralo kaliseela choosdam, sarenaa?",
+      "category": "Friendship",
+      "generated_at": "2026-12-13T00:03:46.318029"
+    },
+    {
+      "english": "Talk to me anytime, I’m listening.",
+      "telugu": "ఎప్పుడైనా చెప్పు, నేను వినుతున్నా.",
+      "transliteration": "Eppudainaa cheppu, nenu vinu tuntunaa.",
+      "category": "Friendship",
+      "generated_at": "2026-12-13T00:03:46.318031"
     }
   ],
-  "last_updated": "2026-12-12T14:44:45.634057"
+  "last_updated": "2026-12-13T00:03:46.318032"
 }
