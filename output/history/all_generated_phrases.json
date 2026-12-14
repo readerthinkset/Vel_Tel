@@ -9022,7 +9022,28 @@
       "transliteration": "Mokkalaaga nemmadi gaa periganiyvu.",
       "category": "Patience",
       "generated_at": "2026-12-14T06:25:57.882356"
+    },
+    {
+      "english": "What time are we leaving?",
+      "telugu": "మనం ఎప్పుడు బయలుదేరాలి?",
+      "transliteration": "Manaṁ eppuḍu bayaluderaali?",
+      "category": "Time",
+      "generated_at": "2026-12-14T13:56:05.236616"
+    },
+    {
+      "english": "Is it still early, now?",
+      "telugu": "ఇప్పుడు ఇంకా టైమ్ ఉందా?",
+      "transliteration": "Ippuḍu inka ṭaim undaa?",
+      "category": "Time",
+      "generated_at": "2026-12-14T13:56:05.236627"
+    },
+    {
+      "english": "What time do you start work?",
+      "telugu": "మీరు పనికి ఎప్పుడు స్టార్ట్ చేస్తారు?",
+      "transliteration": "Mīru paniki eppuḍu start chestaaru?",
+      "category": "Time",
+      "generated_at": "2026-12-14T13:56:05.236629"
     }
   ],
-  "last_updated": "2026-12-14T06:25:57.882358"
+  "last_updated": "2026-12-14T13:56:05.236630"
 }
