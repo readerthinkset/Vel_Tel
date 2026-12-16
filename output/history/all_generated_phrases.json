@@ -9190,7 +9190,28 @@
       "transliteration": "Ee roju bagane unnava ani ashisthunna.",
       "category": "Greetings",
       "generated_at": "2026-12-16T18:55:58.225038"
+    },
+    {
+      "english": "Thanks a lot, I really mean it.",
+      "telugu": "చాలా ధన్యవాదాలు, నిజంగా నా మాట.",
+      "transliteration": "Chalaa dhanyavaadaalu, nijanga naa maata.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-16T23:03:13.773373"
+    },
+    {
+      "english": "I’m grateful, you checked on me.",
+      "telugu": "నాకు ధన్యవాదాలు, నువ్వు చూసావు.",
+      "transliteration": "Naaku dhanyavaadaalu, nuvvu choosaavu.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-16T23:03:13.773386"
+    },
+    {
+      "english": "Thank you, that helped me a lot.",
+      "telugu": "ధన్యవాదాలు, అది నాకు చాలా ఉపయోగపడింది.",
+      "transliteration": "Dhanyavaadaalu, adi naaku chaalaa upayoga padindi.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-16T23:03:13.773388"
     }
   ],
-  "last_updated": "2026-12-16T18:55:58.225039"
+  "last_updated": "2026-12-16T23:03:13.773390"
 }
