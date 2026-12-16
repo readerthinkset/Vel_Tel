@@ -9106,7 +9106,28 @@
       "transliteration": "Ikkadiki rā, ninnu daggaragā kāvāli.",
       "category": "Love",
       "generated_at": "2026-12-15T19:30:32.072174"
+    },
+    {
+      "english": "Please tell me, Amma, what happened?",
+      "telugu": "అమ్మా, ఏమైంది చెప్పు ప్లీజ్.",
+      "transliteration": "Ammaa, emainā cheppu pleez.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-16T03:43:16.635465"
+    },
+    {
+      "english": "Nanna, are we going outside today?",
+      "telugu": "నాన్నా, ఇవాళ బయటకి వెళ్తామా?",
+      "transliteration": "Nannā, ivāḷa baṭaṭaki veḷtāmā?",
+      "category": "Family Terms",
+      "generated_at": "2026-12-16T03:43:16.635481"
+    },
+    {
+      "english": "Sister, can you help me for a sec?",
+      "telugu": "అక్కా, ఒక్క నిమిషం హెల్ప్ చేయవా?",
+      "transliteration": "Akkaa, okka nimisham help chēyavā?",
+      "category": "Family Terms",
+      "generated_at": "2026-12-16T03:43:16.635483"
     }
   ],
-  "last_updated": "2026-12-15T19:30:32.072176"
+  "last_updated": "2026-12-16T03:43:16.635485"
 }
