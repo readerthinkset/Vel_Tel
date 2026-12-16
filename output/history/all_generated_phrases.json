@@ -9169,7 +9169,28 @@
       "transliteration": "నాకు తేలికగా ఉంది, ఏ టెన్షన్ లేదు.",
       "category": "Joy",
       "generated_at": "2026-12-16T11:43:33.612490"
+    },
+    {
+      "english": "Hey, nice to meet you again!",
+      "telugu": "హే, మళ్లీ నిన్ను కలవడం ఆనందం.",
+      "transliteration": "Hey, malli ninnu kalavadam anandam.",
+      "category": "Greetings",
+      "generated_at": "2026-12-16T18:55:58.225019"
+    },
+    {
+      "english": "Good morning, ready for the day?",
+      "telugu": "శుభోదయం, ఈరోజుకు రెడీగా ఉన్నావా?",
+      "transliteration": "Shubhodayam, ee rojulaku ready ga unnava?",
+      "category": "Greetings",
+      "generated_at": "2026-12-16T18:55:58.225036"
+    },
+    {
+      "english": "Hope you’re doing well today.",
+      "telugu": "ఈరోజు బాగానే ఉన్నావని ఆశిస్తున్నా.",
+      "transliteration": "Ee roju bagane unnava ani ashisthunna.",
+      "category": "Greetings",
+      "generated_at": "2026-12-16T18:55:58.225038"
     }
   ],
-  "last_updated": "2026-12-16T11:43:33.612492"
+  "last_updated": "2026-12-16T18:55:58.225039"
 }
