@@ -9232,7 +9232,28 @@
       "transliteration": "Mundhe kshaminchandi, chinnadainaa.",
       "category": "Kindness",
       "generated_at": "2026-12-17T05:43:10.032711"
+    },
+    {
+      "english": "Is it four, or five?",
+      "telugu": "ఇది నాలుగా, ఐదా?",
+      "transliteration": "Idi nalugaa, aidhaa?",
+      "category": "Numbers",
+      "generated_at": "2026-12-17T15:04:35.937535"
+    },
+    {
+      "english": "Show me the number two.",
+      "telugu": "రెండు సంఖ్య చూపించండి.",
+      "transliteration": "Rendu sankhya choopinchaṇḍi.",
+      "category": "Numbers",
+      "generated_at": "2026-12-17T15:04:35.937547"
+    },
+    {
+      "english": "I just need one more.",
+      "telugu": "ఇంకో ఒక్కటి కావాలి.",
+      "transliteration": "Inko okkaṭi kaavaali.",
+      "category": "Numbers",
+      "generated_at": "2026-12-17T15:04:35.937549"
     }
   ],
-  "last_updated": "2026-12-17T05:43:10.032713"
+  "last_updated": "2026-12-17T15:04:35.937551"
 }
