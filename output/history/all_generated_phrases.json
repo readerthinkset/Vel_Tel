@@ -9211,7 +9211,28 @@
       "transliteration": "Dhanyavaadaalu, adi naaku chaalaa upayoga padindi.",
       "category": "Gratitude",
       "generated_at": "2026-12-16T23:03:13.773388"
+    },
+    {
+      "english": "Be patient, things take time.",
+      "telugu": "నెమ్మదిగా తీసుకోండి, ఇవి సమయం పడతాయి.",
+      "transliteration": "Nemmadi ga thisukondi, ivii samayam padathai.",
+      "category": "Kindness",
+      "generated_at": "2026-12-17T05:43:10.032690"
+    },
+    {
+      "english": "Speak slowly, it helps everyone.",
+      "telugu": "నెమ్మదిగా మాట్లాడండి, అందరికీ బాగుంటుంది.",
+      "transliteration": "Nemmadi ga matladandi, andariki baaguntundi.",
+      "category": "Kindness",
+      "generated_at": "2026-12-17T05:43:10.032707"
+    },
+    {
+      "english": "Say sorry first, even if small.",
+      "telugu": "ముందే క్షమించండి, చిన్నదే అయినా.",
+      "transliteration": "Mundhe kshaminchandi, chinnadainaa.",
+      "category": "Kindness",
+      "generated_at": "2026-12-17T05:43:10.032711"
     }
   ],
-  "last_updated": "2026-12-16T23:03:13.773390"
+  "last_updated": "2026-12-17T05:43:10.032713"
 }
