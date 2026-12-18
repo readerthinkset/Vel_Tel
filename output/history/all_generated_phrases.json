@@ -9316,7 +9316,28 @@
       "transliteration": "Bhayamgaa unnaa ainaa cheseyandi.",
       "category": "Courage",
       "generated_at": "2026-12-18T14:59:52.995994"
+    },
+    {
+      "english": "Hi, what’s your name?",
+      "telugu": "హాయ్, మీ పేరు ఏంటి?",
+      "transliteration": "Haayi, me peru enti?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-18T20:31:14.347435"
+    },
+    {
+      "english": "How’s it going with you today?",
+      "telugu": "ఈ రోజు మీ సంగతులు ఏంటి?",
+      "transliteration": "Ee roju me sangathulu enti?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-18T20:31:14.347447"
+    },
+    {
+      "english": "I’m from America, by the way.",
+      "telugu": "వెسے, నేను అమెరికా నుంచి వచ్చాను.",
+      "transliteration": "Vese, nenu America nunchi vachanu.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-18T20:31:14.347448"
     }
   ],
-  "last_updated": "2026-12-18T14:59:52.995996"
+  "last_updated": "2026-12-18T20:31:14.347450"
 }
