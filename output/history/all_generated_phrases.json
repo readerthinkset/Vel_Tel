@@ -9274,7 +9274,28 @@
       "transliteration": "Chinnaga modalu pett i namm̄akam penchuko.",
       "category": "Wisdom",
       "generated_at": "2026-12-17T20:34:45.674894"
+    },
+    {
+      "english": "Breathe in, relax your shoulders.",
+      "telugu": "ఊపిరి పీల్చుకోండి, భుజాలు వదలండి.",
+      "transliteration": "Oo piri peelchukondi, bhujalu vadalandi",
+      "category": "Balance",
+      "generated_at": "2026-12-18T05:10:22.278685"
+    },
+    {
+      "english": "Keep your gaze steady, breathe.",
+      "telugu": "చూపు స్థిరంగా ఉంచండి, శ్వాస తీసుకోండి.",
+      "transliteration": "Choopu sthiramga unchandi, shwas teesukondi",
+      "category": "Balance",
+      "generated_at": "2026-12-18T05:10:22.278697"
+    },
+    {
+      "english": "Shift a little, stay balanced.",
+      "telugu": "కొంచెం బరువు మార్చండి, బ్యాలెన్స్‌ ఉంచండి.",
+      "transliteration": "Konchem baruvu maarchandi, balance unchandi",
+      "category": "Balance",
+      "generated_at": "2026-12-18T05:10:22.278699"
     }
   ],
-  "last_updated": "2026-12-17T20:34:45.674896"
+  "last_updated": "2026-12-18T05:10:22.278701"
 }
