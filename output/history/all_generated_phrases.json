@@ -9295,7 +9295,28 @@
       "transliteration": "Konchem baruvu maarchandi, balance unchandi",
       "category": "Balance",
       "generated_at": "2026-12-18T05:10:22.278699"
+    },
+    {
+      "english": "Go ahead, even if it’s awkward.",
+      "telugu": "అసౌకర్యంగా ఉన్నా ముందుకు వెళ్లండి.",
+      "transliteration": "Asaukyamgaa unnaa munduku vellandi.",
+      "category": "Courage",
+      "generated_at": "2026-12-18T14:59:52.995980"
+    },
+    {
+      "english": "Speak up, and take the pause.",
+      "telugu": "కొంచెం ఆగి అయినా మాట్లాడండి.",
+      "transliteration": "Konchem aagi ainaa maatlaadandi.",
+      "category": "Courage",
+      "generated_at": "2026-12-18T14:59:52.995992"
+    },
+    {
+      "english": "You’re scared, but act anyway.",
+      "telugu": "భయంగా ఉన్నా అయినా చేసేయండి.",
+      "transliteration": "Bhayamgaa unnaa ainaa cheseyandi.",
+      "category": "Courage",
+      "generated_at": "2026-12-18T14:59:52.995994"
     }
   ],
-  "last_updated": "2026-12-18T05:10:22.278701"
+  "last_updated": "2026-12-18T14:59:52.995996"
 }
