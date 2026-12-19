@@ -9358,7 +9358,28 @@
       "transliteration": "Kalla choopu mr̥dhuvugā cheskondi, mukham relax cheyyandi.",
       "category": "Mindfulness",
       "generated_at": "2026-12-19T05:00:09.792542"
+    },
+    {
+      "english": "It’s okay, I’ll manage this.",
+      "telugu": "పరవాలేదు, నేనిదాన్ని నెగ్గగలను.",
+      "transliteration": "Paaravaaledu, nenidanni neggagalanu.",
+      "category": "Confidence",
+      "generated_at": "2026-12-19T14:07:05.148605"
+    },
+    {
+      "english": "I can do it, slowly now.",
+      "telugu": "నేను చెయ్యగలను, ఇప్పుడు నిదానంగా.",
+      "transliteration": "Nenu cheyyagalanu, ippudu nidanangaa.",
+      "category": "Confidence",
+      "generated_at": "2026-12-19T14:07:05.148616"
+    },
+    {
+      "english": "I’m learning, and that’s enough.",
+      "telugu": "నేర్చుకుంటున్నాను, అంతే చాలు.",
+      "transliteration": "Nerchుకుంటున్నాను, anthe chaalu.",
+      "category": "Confidence",
+      "generated_at": "2026-12-19T14:07:05.148617"
     }
   ],
-  "last_updated": "2026-12-19T05:00:09.792544"
+  "last_updated": "2026-12-19T14:07:05.148618"
 }
