@@ -9505,7 +9505,28 @@
       "transliteration": "Alaage thondarapadoddu, opikaga try cheyi.",
       "category": "Perseverance",
       "generated_at": "2026-12-21T17:53:40.028249"
+    },
+    {
+      "english": "It’s fine, let’s drop it now.",
+      "telugu": "పరవాలేదు, ఇప్పుడే వదేద్దాం.",
+      "transliteration": "Paravaaledu, ippude vadeddaam.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-21T23:00:55.079281"
+    },
+    {
+      "english": "I forgive you, but we’ll be careful.",
+      "telugu": "నేను క్షమించాను, కానీ ఇంకొంచెం జాగ్రత్తగా.",
+      "transliteration": "Nenu kshaminchaanu, kaani inkochcheam jaagrattagaa.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-21T23:00:55.079297"
+    },
+    {
+      "english": "I understand, let’s not fight anymore.",
+      "telugu": "అర్థమైంది, ఇంకెప్పుడు గొడవ వద్దు.",
+      "transliteration": "Ardhamayyindi, inkeppudu godava voddu.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-21T23:00:55.079299"
     }
   ],
-  "last_updated": "2026-12-21T17:53:40.028251"
+  "last_updated": "2026-12-21T23:00:55.079301"
 }
