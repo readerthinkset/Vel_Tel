@@ -9484,7 +9484,28 @@
       "transliteration": "Antha thondarapadoddu, sariggaa vachchesthundi.",
       "category": "Growth",
       "generated_at": "2026-12-21T05:26:01.065396"
+    },
+    {
+      "english": "Keep practicing, you’ll get it soon.",
+      "telugu": "ఇలా ప్రాక్టీస్ చేస్తే త్వరలో వచ్చేస్తుంది.",
+      "transliteration": "Ila practice chesthe twaralo vachchesthundi.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-21T17:53:40.028235"
+    },
+    {
+      "english": "Take your time, and move on.",
+      "telugu": "సమయం తీసుకో, ముందుకు వెళ్లి.",
+      "transliteration": "Samayam theesuko, munduku velli.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-21T17:53:40.028248"
+    },
+    {
+      "english": "Don’t rush, try with patience.",
+      "telugu": "అలాగే తొందరపడొద్దు, ఓపికగా ట్రై చేయి.",
+      "transliteration": "Alaage thondarapadoddu, opikaga try cheyi.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-21T17:53:40.028249"
     }
   ],
-  "last_updated": "2026-12-21T05:26:01.065398"
+  "last_updated": "2026-12-21T17:53:40.028251"
 }
