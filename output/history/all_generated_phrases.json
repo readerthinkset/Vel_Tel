@@ -9526,7 +9526,28 @@
       "transliteration": "Ardhamayyindi, inkeppudu godava voddu.",
       "category": "Forgiveness",
       "generated_at": "2026-12-21T23:00:55.079299"
+    },
+    {
+      "english": "Can I get an auto to airport?",
+      "telugu": "విమానం దగ్గరికి ఆటో దొరుకుతుందా?",
+      "transliteration": "Vimaana daggariki auto dorukutunda?",
+      "category": "Travel",
+      "generated_at": "2026-12-22T06:38:19.097624"
+    },
+    {
+      "english": "How much is the taxi fare here?",
+      "telugu": "ఇక్కడ టాక్సీ ఛార్జ్ ఎంత?",
+      "transliteration": "Ikkada taxi charge entha?",
+      "category": "Travel",
+      "generated_at": "2026-12-22T06:38:19.097635"
+    },
+    {
+      "english": "Is there a bus to that place?",
+      "telugu": "అక్కడికి బస్సు ఉందా?",
+      "transliteration": "Aadiki bus undaa?",
+      "category": "Travel",
+      "generated_at": "2026-12-22T06:38:19.097637"
     }
   ],
-  "last_updated": "2026-12-21T23:00:55.079301"
+  "last_updated": "2026-12-22T06:38:19.097638"
 }
