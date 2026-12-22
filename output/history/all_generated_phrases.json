@@ -9547,7 +9547,28 @@
       "transliteration": "Aadiki bus undaa?",
       "category": "Travel",
       "generated_at": "2026-12-22T06:38:19.097637"
+    },
+    {
+      "english": "Thanks for always being there, friend.",
+      "telugu": "నువ్వు ఎప్పుడూ తోడుగా ఉంటావు, థ్యాంక్స్.",
+      "transliteration": "Nuvvu eppudu thodugaa untaavu, thanks.",
+      "category": "Friendship",
+      "generated_at": "2026-12-22T15:52:11.829184"
+    },
+    {
+      "english": "Your messages make my day brighter.",
+      "telugu": "నీ మెసేజ్‌లు నా రోజును ఇంకా బాగ చేస్తాయి.",
+      "transliteration": "Nee messages na roju inni baga chestayi.",
+      "category": "Friendship",
+      "generated_at": "2026-12-22T15:52:11.829200"
+    },
+    {
+      "english": "I’m lucky to have you as a friend.",
+      "telugu": "నిన్ను ఫ్రెండ్‌గా దొరకడం నా అదృష్టం.",
+      "transliteration": "Ninnu friend-ga dorakadam naa adrustam.",
+      "category": "Friendship",
+      "generated_at": "2026-12-22T15:52:11.829202"
     }
   ],
-  "last_updated": "2026-12-22T06:38:19.097638"
+  "last_updated": "2026-12-22T15:52:11.829204"
 }
