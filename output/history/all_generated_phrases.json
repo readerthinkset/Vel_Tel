@@ -9568,7 +9568,28 @@
       "transliteration": "Ninnu friend-ga dorakadam naa adrustam.",
       "category": "Friendship",
       "generated_at": "2026-12-22T15:52:11.829202"
+    },
+    {
+      "english": "Tell me the time, please.",
+      "telugu": "సమయం చెప్పండి, ప్లీజ్.",
+      "transliteration": "Samayam cheppandi, please.",
+      "category": "Time",
+      "generated_at": "2026-12-22T21:27:16.734263"
+    },
+    {
+      "english": "Do you know the time now?",
+      "telugu": "ఇప్పుడు సమయం తెలుసా?",
+      "transliteration": "Ippudu samayam telusa?",
+      "category": "Time",
+      "generated_at": "2026-12-22T21:27:16.734276"
+    },
+    {
+      "english": "It’s about ten, I guess.",
+      "telugu": "దాదాపు పది అయి ఉంటుందేమో.",
+      "transliteration": "Daadapu padi ayi untundo emo.",
+      "category": "Time",
+      "generated_at": "2026-12-22T21:27:16.734279"
     }
   ],
-  "last_updated": "2026-12-22T15:52:11.829204"
+  "last_updated": "2026-12-22T21:27:16.734281"
 }
