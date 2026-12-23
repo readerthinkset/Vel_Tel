@@ -9631,7 +9631,28 @@
       "transliteration": "Bāgā vini, mallī prayatnistānu.",
       "category": "Purpose",
       "generated_at": "2026-12-23T15:47:43.197958"
+    },
+    {
+      "english": "Hope, one step at a time.",
+      "telugu": "ఆశతో, ఒక్క అడుగు చొప్పున ముందుకెళ్దాం.",
+      "transliteration": "Aashatho, okka adugu choppuna mundukeldam.",
+      "category": "Hope",
+      "generated_at": "2026-12-23T21:19:40.746750"
+    },
+    {
+      "english": "You’ve got time, keep hoping.",
+      "telugu": "నీకు టైమ్ ఉంది, ఆశపోకుండా ఉండు.",
+      "transliteration": "Neeku time undi, aashapoka undu.",
+      "category": "Hope",
+      "generated_at": "2026-12-23T21:19:40.746761"
+    },
+    {
+      "english": "Even today, something good can happen.",
+      "telugu": "ఇప్పటికీ, ఏదో మంచి జరగొచ్చు.",
+      "transliteration": "Ippatiki, edho manchi jaragocchu.",
+      "category": "Hope",
+      "generated_at": "2026-12-23T21:19:40.746763"
     }
   ],
-  "last_updated": "2026-12-23T15:47:43.197961"
+  "last_updated": "2026-12-23T21:19:40.746765"
 }
