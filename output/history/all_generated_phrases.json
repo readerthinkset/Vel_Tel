@@ -9673,7 +9673,28 @@
       "transliteration": "Ankul, ee bike-ni oka saari chusesthaaraa?",
       "category": "Family Terms",
       "generated_at": "2026-12-24T05:57:16.312474"
+    },
+    {
+      "english": "We’ll wait for a moment, thanks.",
+      "telugu": "మేము కాసేపు వేచి ఉంటాం, ధన్యవాదాలు.",
+      "transliteration": "Mēmu kāsaepu vēchi untāṁ, dhanyavādālu.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-24T15:41:52.042163"
+    },
+    {
+      "english": "Can I get a fresh menu, please?",
+      "telugu": "కొత్త మెను ఇవ్వగలరా, దయచేసి?",
+      "transliteration": "Kotta menu ivagalārā, dayachēsi?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-24T15:41:52.042179"
+    },
+    {
+      "english": "What’s the most popular dish here?",
+      "telugu": "ఇక్కడ అందరికంటే ఎక్కువగా ఏది తింటారు?",
+      "transliteration": "Ikkada andarikantē ekkuvaga ēdi tintāru?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-24T15:41:52.042181"
     }
   ],
-  "last_updated": "2026-12-24T05:57:16.312476"
+  "last_updated": "2026-12-24T15:41:52.042183"
 }
