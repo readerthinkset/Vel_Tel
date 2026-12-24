@@ -9694,7 +9694,28 @@
       "transliteration": "Ikkada andarikantē ekkuvaga ēdi tintāru?",
       "category": "Restaurant",
       "generated_at": "2026-12-24T15:41:52.042181"
+    },
+    {
+      "english": "What sizes do you have in this?",
+      "telugu": "దీనిలో ఎలాంటి సైజులు ఉన్నాయి?",
+      "transliteration": "Deenilo elanti saizulu unnayi?",
+      "category": "Shopping",
+      "generated_at": "2026-12-24T21:17:26.892968"
+    },
+    {
+      "english": "Is there any offer on this today?",
+      "telugu": "ఈ రోజు దీంట్లో ఏదైనా ఆఫర్ ఉందా?",
+      "transliteration": "Ee roju deentlo edaina offer unda?",
+      "category": "Shopping",
+      "generated_at": "2026-12-24T21:17:26.892979"
+    },
+    {
+      "english": "Do you have this in blue color?",
+      "telugu": "ఇది బ్లూ కలర్‌లో ఉందా?",
+      "transliteration": "Idi blue color-lo unda?",
+      "category": "Shopping",
+      "generated_at": "2026-12-24T21:17:26.892981"
     }
   ],
-  "last_updated": "2026-12-24T15:41:52.042183"
+  "last_updated": "2026-12-24T21:17:26.892983"
 }
