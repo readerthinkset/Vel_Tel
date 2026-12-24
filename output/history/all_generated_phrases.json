@@ -9652,7 +9652,28 @@
       "transliteration": "Ippatiki, edho manchi jaragocchu.",
       "category": "Hope",
       "generated_at": "2026-12-23T21:19:40.746763"
+    },
+    {
+      "english": "Grandma, please give me a hand.",
+      "telugu": "అమ్మమ్మా, నాకు ఒకసారి సహాయం చేస్తారా?",
+      "transliteration": "Ammammaa, naaku oka saari sahayam chesthaara?",
+      "category": "Family Terms",
+      "generated_at": "2026-12-24T05:57:16.312456"
+    },
+    {
+      "english": "Grandpa, come here and listen.",
+      "telugu": "అత్తయ్యా, ఇక్కడికి వచ్చి వినండి.",
+      "transliteration": "Aththaiyaa, ikkadeeki vachchi vinandi.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-24T05:57:16.312473"
+    },
+    {
+      "english": "Uncle, can you fix this bike?",
+      "telugu": "అంకుల్, ఈ బైక్‌ని ఒకసారి చూసేస్తారా?",
+      "transliteration": "Ankul, ee bike-ni oka saari chusesthaaraa?",
+      "category": "Family Terms",
+      "generated_at": "2026-12-24T05:57:16.312474"
     }
   ],
-  "last_updated": "2026-12-23T21:19:40.746765"
+  "last_updated": "2026-12-24T05:57:16.312476"
 }
