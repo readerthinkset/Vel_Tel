@@ -9736,7 +9736,28 @@
       "transliteration": "Malli vacharu, lopaliki randi.",
       "category": "Greetings",
       "generated_at": "2026-12-25T05:50:51.140817"
+    },
+    {
+      "english": "Your presence feels like peace to me.",
+      "telugu": "మీ దగ్గరుంటే నాకు ప్రశాంతంగా ఉంటుంది.",
+      "transliteration": "Mee daggarunte naaku prashaanthangaa untundi.",
+      "category": "Love",
+      "generated_at": "2026-12-25T15:42:31.027028"
+    },
+    {
+      "english": "I missed you, so much, today.",
+      "telugu": "ఈ రోజు మీకోసం చాలా మిస్సయ్యాను.",
+      "transliteration": "Ee roju meekosam chalaa miss ayyanu.",
+      "category": "Love",
+      "generated_at": "2026-12-25T15:42:31.027044"
+    },
+    {
+      "english": "Take my hand, and trust me.",
+      "telugu": "నన్ను కాస్త పట్టుకోండి, నమ్మండి.",
+      "transliteration": "Nannu kaasta pattukondi, nammandi.",
+      "category": "Love",
+      "generated_at": "2026-12-25T15:42:31.027046"
     }
   ],
-  "last_updated": "2026-12-25T05:50:51.140819"
+  "last_updated": "2026-12-25T15:42:31.027048"
 }
