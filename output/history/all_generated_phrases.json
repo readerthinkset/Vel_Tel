@@ -9715,7 +9715,28 @@
       "transliteration": "Idi blue color-lo unda?",
       "category": "Shopping",
       "generated_at": "2026-12-24T21:17:26.892981"
+    },
+    {
+      "english": "Good morning, hope you’re feeling okay.",
+      "telugu": "శుభోదయం, మీరు బాగానే ఉన్నారని ఆశిస్తున్నాను.",
+      "transliteration": "Shubhodayam, meeru baagane unnara ani aashistunnanu.",
+      "category": "Greetings",
+      "generated_at": "2026-12-25T05:50:51.140800"
+    },
+    {
+      "english": "Hey, great to see you today!",
+      "telugu": "హేయ్, నేడు మిమ్మల్ని చూడటం చాలా బాగుంది!",
+      "transliteration": "Hey, nedu mimmlni chudatam chaala baagundi!",
+      "category": "Greetings",
+      "generated_at": "2026-12-25T05:50:51.140815"
+    },
+    {
+      "english": "Welcome back, come in.",
+      "telugu": "మళ్లీ వచ్చారు, లోపలికి రండి.",
+      "transliteration": "Malli vacharu, lopaliki randi.",
+      "category": "Greetings",
+      "generated_at": "2026-12-25T05:50:51.140817"
     }
   ],
-  "last_updated": "2026-12-24T21:17:26.892983"
+  "last_updated": "2026-12-25T05:50:51.140819"
 }
