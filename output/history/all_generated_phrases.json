@@ -9820,7 +9820,28 @@
       "transliteration": "Meeru moodu chupinchagalara?",
       "category": "Numbers",
       "generated_at": "2026-12-26T14:54:02.418956"
+    },
+    {
+      "english": "Feel your feet, stay steady.",
+      "telugu": "మీ పాదాలు ఫీల్ చేయండి, స్థిరంగా ఉండండి.",
+      "transliteration": "Mee paadaalu feel cheyyandi, sthiramgaa undandi.",
+      "category": "Balance",
+      "generated_at": "2026-12-26T20:07:40.409063"
+    },
+    {
+      "english": "Exhale slowly, keep your balance.",
+      "telugu": "నెమ్మదిగా ఊదండి, బ్యాలెన్స్‌గా ఉండండి.",
+      "transliteration": "Nemmadi gaa oodandi, balance gaa undandi.",
+      "category": "Balance",
+      "generated_at": "2026-12-26T20:07:40.409080"
+    },
+    {
+      "english": "Bend a little, relax and hold.",
+      "telugu": "కొంచెం వంగండి, రిలాక్స్‌గా పట్టుకోండి.",
+      "transliteration": "Konchem vangandi, relax gaa pattu koondi.",
+      "category": "Balance",
+      "generated_at": "2026-12-26T20:07:40.409084"
     }
   ],
-  "last_updated": "2026-12-26T14:54:02.418958"
+  "last_updated": "2026-12-26T20:07:40.409086"
 }
