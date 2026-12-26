@@ -9799,7 +9799,28 @@
       "transliteration": "Ippude chinna vakyam try chey.",
       "category": "Inspiration",
       "generated_at": "2026-12-26T05:44:24.758333"
+    },
+    {
+      "english": "Which number comes next, please?",
+      "telugu": "తర్వాత ఏ సంఖ్య వస్తుంది, దయచేసి?",
+      "transliteration": "Tharvaatha e sankhya vasthundi, dayachesi?",
+      "category": "Numbers",
+      "generated_at": "2026-12-26T14:54:02.418944"
+    },
+    {
+      "english": "Please mark number one here.",
+      "telugu": "దగ్గరలో ఒకటో సంఖ్య రాసేయండి.",
+      "transliteration": "Daggara lo okato sankhya raseyandi.",
+      "category": "Numbers",
+      "generated_at": "2026-12-26T14:54:02.418955"
+    },
+    {
+      "english": "Can you show me three?",
+      "telugu": "మీరు మూడు చూపించగలరా?",
+      "transliteration": "Meeru moodu chupinchagalara?",
+      "category": "Numbers",
+      "generated_at": "2026-12-26T14:54:02.418956"
     }
   ],
-  "last_updated": "2026-12-26T05:44:24.758335"
+  "last_updated": "2026-12-26T14:54:02.418958"
 }
