@@ -9862,7 +9862,28 @@
       "transliteration": "Emainaa jariginaa tala ettukuni undandi.",
       "category": "Strength",
       "generated_at": "2026-12-27T05:34:34.335707"
+    },
+    {
+      "english": "Thank you, it really helped.",
+      "telugu": "ధన్యవాదాలు, నిజంగా బాగా సహాయపడింది.",
+      "transliteration": "Danyavaadalu, nijamgaa baagaa sahaayapadindi.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-27T15:19:07.873387"
+    },
+    {
+      "english": "I’m thankful for your support.",
+      "telugu": "మీ సపోర్ట్‌కి చాలా కృతజ్ఞతలు.",
+      "transliteration": "Mee support ki chaalaa kruthagnathalu.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-27T15:19:07.873398"
+    },
+    {
+      "english": "Thanks for taking care of it.",
+      "telugu": "అది చూసుకున్నందుకు ధన్యవాదాలు.",
+      "transliteration": "Adi choosukunnandhuku danyavaadalu.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-27T15:19:07.873400"
     }
   ],
-  "last_updated": "2026-12-27T05:34:34.335709"
+  "last_updated": "2026-12-27T15:19:07.873402"
 }
