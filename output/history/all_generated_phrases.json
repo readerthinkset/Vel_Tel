@@ -9883,7 +9883,28 @@
       "transliteration": "Adi choosukunnandhuku danyavaadalu.",
       "category": "Gratitude",
       "generated_at": "2026-12-27T15:19:07.873400"
+    },
+    {
+      "english": "Speak kindly, it really helps.",
+      "telugu": "మాటలను మృదువుగా మాట్లాడండి, నిజంగా సహాయం అవుతుంది.",
+      "transliteration": "Maatlanu mr̥duvugaa maatlaadandi, nijangaa sahayamu avutundi.",
+      "category": "Kindness",
+      "generated_at": "2026-12-27T20:39:28.437633"
+    },
+    {
+      "english": "Check in, how are you doing?",
+      "telugu": "ఏమిటి సంగతులు, ఎలా ఉంది?",
+      "transliteration": "Emiti sangathulu, elaa undi?",
+      "category": "Kindness",
+      "generated_at": "2026-12-27T20:39:28.437645"
+    },
+    {
+      "english": "Let’s be patient with everyone.",
+      "telugu": "అందరికీ కొంచెం ఓపిక చూపిద్దాం.",
+      "transliteration": "Andariki konchem opika choopiddam.",
+      "category": "Kindness",
+      "generated_at": "2026-12-27T20:39:28.437647"
     }
   ],
-  "last_updated": "2026-12-27T15:19:07.873402"
+  "last_updated": "2026-12-27T20:39:28.437649"
 }
