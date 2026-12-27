@@ -9841,7 +9841,28 @@
       "transliteration": "Konchem vangandi, relax gaa pattu koondi.",
       "category": "Balance",
       "generated_at": "2026-12-26T20:07:40.409084"
+    },
+    {
+      "english": "You can do it, one more try.",
+      "telugu": "మీరు చేయగలరు, మరోసారి ప్రయత్నించండి.",
+      "transliteration": "Meeru cheyagalru, maro sari prayatninchandi.",
+      "category": "Strength",
+      "generated_at": "2026-12-27T05:34:34.335694"
+    },
+    {
+      "english": "Take a deep breath, then go.",
+      "telugu": "ఒకసారి లోతుగా శ్వాస తీసుకుని ముందుకు వెళ్లండి.",
+      "transliteration": "Okasari lotugaa shvaasa teesukuni munduku vellandi.",
+      "category": "Strength",
+      "generated_at": "2026-12-27T05:34:34.335705"
+    },
+    {
+      "english": "Keep your head up, no matter what.",
+      "telugu": "ఏమైనా జరిగినా తల ఎత్తుకుని ఉండండి.",
+      "transliteration": "Emainaa jariginaa tala ettukuni undandi.",
+      "category": "Strength",
+      "generated_at": "2026-12-27T05:34:34.335707"
     }
   ],
-  "last_updated": "2026-12-26T20:07:40.409086"
+  "last_updated": "2026-12-27T05:34:34.335709"
 }
