@@ -10009,7 +10009,28 @@
       "transliteration": "Nemmadiga unte anandam daggaravutundi.",
       "category": "Happiness",
       "generated_at": "2026-12-29T16:31:16.895880"
+    },
+    {
+      "english": "Where are you headed today?",
+      "telugu": "ఈరోజు ఎక్కడికి వెళ్తున్నారు?",
+      "transliteration": "Ee roju ekkadaiki velthunnaru?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-29T22:19:45.397764"
+    },
+    {
+      "english": "I’m looking for a pharmacy.",
+      "telugu": "ఫార్మసీ ఎక్కడ ఉంది అనుకుంటున్నాను.",
+      "transliteration": "Farmasi ekkada undi ani anukuntunnanu.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-29T22:19:45.397775"
+    },
+    {
+      "english": "Is this seat taken?",
+      "telugu": "ఇక్కడ కూర్చోవచ్చా?",
+      "transliteration": "Ikkada kurchovaccha?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-29T22:19:45.397776"
     }
   ],
-  "last_updated": "2026-12-29T16:31:16.895882"
+  "last_updated": "2026-12-29T22:19:45.397777"
 }
