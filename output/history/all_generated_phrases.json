@@ -10051,7 +10051,28 @@
       "transliteration": "Naa kaalu kadaladam ledu.",
       "category": "Emergency",
       "generated_at": "2026-12-30T06:07:58.115462"
+    },
+    {
+      "english": "It’s okay, I’m not holding it.",
+      "telugu": "పర్లేదు, నేను పట్టుకోలేదు.",
+      "transliteration": "Parledhu, nenu pattukoleda.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-30T16:04:05.801442"
+    },
+    {
+      "english": "I’m letting this go, seriously.",
+      "telugu": "సీరియస్‌గా నేను వదిలేస్తున్నాను.",
+      "transliteration": "Serious ga nenu vadilisthunnaanu.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-30T16:04:05.801454"
+    },
+    {
+      "english": "Let’s move on, we’re good.",
+      "telugu": "మనం ముందుకెళ్దాం, బాగానే ఉంది.",
+      "transliteration": "Manam mundhuku veldhaam, baaga undhi.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-30T16:04:05.801456"
     }
   ],
-  "last_updated": "2026-12-30T06:07:58.115464"
+  "last_updated": "2026-12-30T16:04:05.801458"
 }
