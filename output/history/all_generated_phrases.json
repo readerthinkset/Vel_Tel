@@ -10030,7 +10030,28 @@
       "transliteration": "Ikkada kurchovaccha?",
       "category": "Basic Phrases",
       "generated_at": "2026-12-29T22:19:45.397776"
+    },
+    {
+      "english": "Please help me urgently, something happened.",
+      "telugu": "దయచేసి, త్వరగా సహాయం చేయండి, ఏదో జరిగింది.",
+      "transliteration": "Dayachesi, tvaraga sahayam cheyyandi, edho jarigindi.",
+      "category": "Emergency",
+      "generated_at": "2026-12-30T06:07:58.115443"
+    },
+    {
+      "english": "I’ve fallen, please send help.",
+      "telugu": "నేను పడిపోయాను, దయచేసి సహాయం పంపండి.",
+      "transliteration": "Nenu padipoyanu, dayachesi sahayam pampandi.",
+      "category": "Emergency",
+      "generated_at": "2026-12-30T06:07:58.115460"
+    },
+    {
+      "english": "I can’t move my leg.",
+      "telugu": "నా కాలు కదలడం లేదు.",
+      "transliteration": "Naa kaalu kadaladam ledu.",
+      "category": "Emergency",
+      "generated_at": "2026-12-30T06:07:58.115462"
     }
   ],
-  "last_updated": "2026-12-29T22:19:45.397777"
+  "last_updated": "2026-12-30T06:07:58.115464"
 }
