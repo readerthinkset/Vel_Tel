@@ -10072,7 +10072,28 @@
       "transliteration": "Manam mundhuku veldhaam, baaga undhi.",
       "category": "Forgiveness",
       "generated_at": "2026-12-30T16:04:05.801456"
+    },
+    {
+      "english": "Wait, it will work out.",
+      "telugu": "ఆగండి, అన్నీ బాగానే అవుతాయి.",
+      "transliteration": "Aagandi, anni baagane avutaayi.",
+      "category": "Patience",
+      "generated_at": "2026-12-30T22:04:32.971156"
+    },
+    {
+      "english": "Chill for now, listen first.",
+      "telugu": "ఇప్పుడు కొంచెం సర్దుకుపోండి, ముందు వినండి.",
+      "transliteration": "Ippudu konchem sardukupondi, mundu vinandi.",
+      "category": "Patience",
+      "generated_at": "2026-12-30T22:04:32.971171"
+    },
+    {
+      "english": "Slow down, you’re doing okay.",
+      "telugu": "కొంచెం నెమ్మదిగా చేయండి, మీరు బాగానే చేస్తున్నారు.",
+      "transliteration": "Konchem nemmadigaa cheyyandi, meeru baagane chestunnaru.",
+      "category": "Patience",
+      "generated_at": "2026-12-30T22:04:32.971172"
     }
   ],
-  "last_updated": "2026-12-30T16:04:05.801458"
+  "last_updated": "2026-12-30T22:04:32.971174"
 }
