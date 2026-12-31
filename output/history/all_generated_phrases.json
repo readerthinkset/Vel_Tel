@@ -10093,7 +10093,28 @@
       "transliteration": "Konchem nemmadigaa cheyyandi, meeru baagane chestunnaru.",
       "category": "Patience",
       "generated_at": "2026-12-30T22:04:32.971172"
+    },
+    {
+      "english": "Excuse me, I’m on my way.",
+      "telugu": "ఎక్స్క్యూస్ మీ, నేను వెళ్తున్నాను.",
+      "transliteration": "Ekskyuus mee, nenu velthunnanu.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-31T06:06:45.298826"
+    },
+    {
+      "english": "Are you free for a minute?",
+      "telugu": "ఒక నిమిషం ఖాళీగా ఉన్నారా?",
+      "transliteration": "Oka nimisham kaaliiga unnara?",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-31T06:06:45.298841"
+    },
+    {
+      "english": "I’ll be right back, don’t worry.",
+      "telugu": "నేను వెంటనే వస్తాను, టెన్షన్ పడొద్దు.",
+      "transliteration": "Nenu ventane vastanu, tenshan padoddu.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-31T06:06:45.298842"
     }
   ],
-  "last_updated": "2026-12-30T22:04:32.971174"
+  "last_updated": "2026-12-31T06:06:45.298844"
 }
